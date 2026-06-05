@@ -1,0 +1,20 @@
+name: My First CI Pipeline
+
+on: [push]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Show current directory
+        run: pwd
+
+      - name: List files
+        run: ls
+
+      - name: Make directory
+        run: mkdir myfolder
+
+      - name: Echo message
+        run: echo "I am learning Github Actions"
